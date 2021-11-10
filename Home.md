@@ -20,6 +20,8 @@ All uploads are on the main branch, it includes the following:
 
 Our discussions and write-up throughout the project can be found in the Wiki tab in the team repository.
 
+Some files need to be downloaded by the teacher, thank you!
+
 
 ******Iterations: Project Reports (Group)******
 
