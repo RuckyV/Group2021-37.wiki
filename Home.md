@@ -8,9 +8,8 @@ ____**Welcome to the Group2021-37 wiki!**____
 
 [week4](https://github.com/RuckyV/Group2021-37/blob/main/week4.xlsx)
 
-[week6](https://github.com/RuckyV/Group37-2021/wiki)
-
-
+[week6.1](https://github.com/RuckyV/Group37-2021/wiki)
+[week6.2](https://github.com/RuckyV/Group2021-37/blob/main/Group37%20%20A.docx)
 
 
 
