@@ -1,6 +1,25 @@
 ******___********************Welcome to our wiki!********************___******
 
-****Our team members:Rucky(Ruoqi Chen) Astrid(Jiale Gu) Connie(Xiaoyu Li) Lily(Lei Chen)****
+The focus of the project was working as a team. In addition, learning to trust and depend on one another. We helped and learned from each other.
+
+********Our team members:********
+
+Rucky(Ruoqi Chen) 
+
+Astrid(Jiale Gu)    
+
+Connie(Xiaoyu Li)   
+
+Lily(Lei Chen)
+
+All uploads are on the main branch, it includes the following:
+
+* Gant chart-The Gant chart was uploaded as an excel file because it contains excel formulas therefore could not be written in a text file.
+* Webpages
+* Images
+
+Our discussions and write-up throughout the project can be found in the Wiki tab in the team repository.
+
 
 ******Iterations: Project Reports (Group)******
 
@@ -10,18 +29,30 @@
 
 [Iteration3](https://github.com/RuckyV/Group2021-37/blob/main/week7%20group37.docx)
 
-******Homework******
+******-Homework-******
+
+********Stakeholder Register********
 
 [week1](https://github.com/RuckyV/Group2021-37/blob/main/90.jpg)
 
+ **********three (3) different personas (fictional characters)**********
+
 [week2](https://github.com/RuckyV/Group2021-37/tree/main/week2)
+
+************Resource Requirement List************
 
 [week3](https://github.com/RuckyV/Group2021-37/blob/main/7a73fd6598a0d1a39c2b90a665970da.png)
 
+**************Gantt chart**************
+
 [week4](https://github.com/RuckyV/Group2021-37/blob/main/week4.xlsx)
+
+**************Risk Register**************
 
 [week6.1](https://github.com/RuckyV/Group37-2021/wiki)
 [week6.2](https://github.com/RuckyV/Group2021-37/blob/main/Group37%20%20A.docx)
+
+ **********User Acceptance Test Results template**********
 
 [week7](https://github.com/RuckyV/Group2021-37/blob/main/week7.xlsx)
 |When:05/11/2021 15:00 PM|Who:Rucky Astrid Lily Connie|Application:Timups| ----------------|--------------------|
@@ -35,5 +66,6 @@
 |6|Watches|Pass|It shows the latest watches in different colors and prices|It shows the latest watches in different colors and prices|
 |7|About us|Failed|Program about us, when this interface launched - the menu should be clear and consistent |The information on this interface is incomplete, some cannot be opened|
 
+********Timups********
 
 [Timups]( https://ruckyv.github.io/Group2021-37/)
