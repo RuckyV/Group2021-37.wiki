@@ -11,9 +11,7 @@ ____**Welcome to the Group2021-37 wiki!**____
 [week6.1](https://github.com/RuckyV/Group37-2021/wiki)
 [week6.2](https://github.com/RuckyV/Group2021-37/blob/main/Group37%20%20A.docx)
 
-
-
-
+[week7](https://github.com/RuckyV/Group2021-37/blob/main/week7.xlsx)
 |When:05/11/2021 15:00 PM|Who:Rucky Astrid Lily Connie|Application:Timups| ----------------|--------------------|
 | -----------       |       -----------       | -----------       |       -----------       | -----------       |     
 |ID|Scenario Title|Status|Scenario| Remarks|
