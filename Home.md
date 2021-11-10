@@ -22,3 +22,6 @@ ____**Welcome to the Group2021-37 wiki!**____
 |5|Contact us |Pass|This page shows the four sections: Full name Email Phone number and Message|Provide a person's basic information for customer reference. A few common questions can be asked on message.|
 |6|Watches|Pass|It shows the latest watches in different colors and prices|It shows the latest watches in different colors and prices|
 |7|About us|Failed|Program about us, when this interface launched - the menu should be clear and consistent |The information on this interface is incomplete, some cannot be opened|
+
+
+[Timups]( https://ruckyv.github.io/Group2021-37/)
