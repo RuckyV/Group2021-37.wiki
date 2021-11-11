@@ -39,7 +39,7 @@ Some files need to be downloaded by the teacher, thank you!
 
  **********three (3) different personas (fictional characters)**********
 
-[week2 3 personas](https://github.com/RuckyV/Group2021-37/tree/main/week2)
+[week2-- 3 personas](https://github.com/RuckyV/Group2021-37/tree/main/week2)
 
 [week2.2](https://github.com/RuckyV/Group2021-37/blob/main/website6.jpg)
 
