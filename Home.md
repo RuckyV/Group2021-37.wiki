@@ -49,7 +49,7 @@ Some files need to be downloaded by the teacher, thank you!
 
 **************Gantt chart**************
 
-[week4](https://github.com/RuckyV/Group2021-37/blob/main/week4.xlsx)
+[week4](https://github.com/RuckyV/Group2021-37/blob/main/Group37.xlsx)
 
 ****************GitHub boards****************
 
