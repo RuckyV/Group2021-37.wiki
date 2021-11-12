@@ -22,14 +22,13 @@ Our discussions and write-up throughout the project can be found in the Wiki tab
 
 Some files need to be downloaded by the teacher, thank you!
 
-
-******Iterations: Project Reports (Group)******
+************************weekly meetings************************
 
 [Iteration1](https://github.com/RuckyV/Group2021-37/blob/main/Iteration%201.docx)
 
 [Iteration2](https://github.com/RuckyV/Group2021-37/blob/main/Iteration%202.docx)
 
-[Iteration3](https://github.com/RuckyV/Group2021-37/blob/main/week7%20group37.docx)
+[Iteration3](https://github.com/RuckyV/Group2021-37/blob/main/Iteration%203.docx)
 
 ******-Homework-******
 
