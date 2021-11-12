@@ -25,7 +25,6 @@ Some files need to be downloaded by the teacher, thank you!
 
 ******Iterations: Project Reports (Group)******
 
-[Iteration1](https://github.com/RuckyV/Group2021-37/blob/main/group%2037%20(3).docx)
 
 [Iteration2](https://github.com/RuckyV/Group2021-37/blob/main/Group37%2C.docx)
 
