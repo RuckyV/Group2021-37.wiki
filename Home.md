@@ -27,7 +27,7 @@ Some files need to be downloaded by the teacher, thank you!
 
 [Iteration1](https://github.com/RuckyV/Group2021-37/blob/main/Iteration%201.docx)
 
-[Iteration2](https://github.com/RuckyV/Group2021-37/blob/main/Group37%2C.docx)
+[Iteration2](https://github.com/RuckyV/Group2021-37/blob/main/Iteration%202.docx)
 
 [Iteration3](https://github.com/RuckyV/Group2021-37/blob/main/week7%20group37.docx)
 
