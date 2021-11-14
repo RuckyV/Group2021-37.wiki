@@ -44,7 +44,7 @@ Some files need to be downloaded by the teacher, thank you!
 
 ************Resource Requirement List************
 
-[week3](https://github.com/RuckyV/Group2021-37/blob/main/resource_needs(1).docx)
+[week3](https://github.com/RuckyV/Group2021-37/blob/main/resource_needs(2).docx)
 
 **************Gantt chart**************
 
